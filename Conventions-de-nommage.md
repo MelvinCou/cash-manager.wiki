@@ -1,8 +1,8 @@
 # Comment bien utiliser Git
 
 ### **Créer une branche ?**
-  `<type>/<name>/<issue_ID>`
-\ **Les types de branche :**
+  `<type>/<name>/<issue_ID>` \
+**Les types de branche :**
 
     - feature: Ajout d’une nouvelle fonctionnalité;
 
