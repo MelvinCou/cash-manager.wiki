@@ -1,6 +1,5 @@
-# Comment bien utiliser Git
 
-### **Créer une branche ?**
+## **Créer une branche ?**
 
   `<type>/<name>/<issue_ID>` 
 
@@ -32,8 +31,10 @@ Le reste fait référence au **numéro du ticket** (issue)
  
 `chore/remove-deprecated-method/924`
 
-### **Nommer ses commits?**
-
+## **Nommer ses commits?**
+  feature: Ajout d’une nouvelle fonctionnalité;
+  bugfix: Correction d’un bug;
+  hotfix: Correction d’un bug critique;
 - Commit often!
 
 - Follow [the guidelines](https://cbea.ms/git-commit/)
