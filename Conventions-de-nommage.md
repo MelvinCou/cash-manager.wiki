@@ -58,24 +58,13 @@ Le reste fait référence au **numéro du ticket** (issue)
 **Sujet** contient une description succinte des changements,
 
 En utilisant l'impératif présent ("change", et non pas "changed" ou "changes")
-Sans majuscule au début
+Sans majuscule au début\
 Pas de "." à la fin de la description
 
-**Description** permet de détailler plus en profondeur les motivations derrière le changement. Les règles sont les mêmes que pour la partie Sujet.
-- Commit often!
+**Description** permet de détailler plus en profondeur les motivations derrière le changement.\
+Les règles sont les mêmes que pour la partie Sujet.
 
-- Follow [the guidelines](https://cbea.ms/git-commit/)
-
-- Use imperative tense (avoid past tense).
-
-- The title of the commit must be a summary of the content and not be too long (less than 50 characters).
-
-- Prefer putting detailed information inside the commit's description.
-
-- Put special keywords at the last line of your message (`Linked`, `Closes`, ...) to link it to an issue or a pull request.  
-  See the [GitHub documentation](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue) for more information.
-
-  Example:
+  Exemple:
   ```sh
   git commit -m 'Infinite loop when pressing Alt-F4
 
