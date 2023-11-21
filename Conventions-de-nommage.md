@@ -2,7 +2,7 @@
 
 ### **Créer une branche ?**
 
-  `<type>/<name>/<issue_ID>` \
+  `<type>/<name>/<issue_ID>` 
 
 **Les types de branche :**
 
@@ -24,20 +24,14 @@
 Le reste fait référence au **numéro du ticket** (issue)
 
 **Quelques exemples** \
-feature/add-users-controller
+`feature/add-users-controller`
  
-hotfix/profile-page-error/621
+`hotfix/profile-page-error/621`
  
-experiment/try-api-key
+`experiment/try-api-key`
  
-chore/remove-deprecated-method/924
-feature/add-users-controller
- 
-hotfix/profile-page-error/621
- 
-experiment/try-api-key
- 
-chore/remove-deprecated-method/924
+`chore/remove-deprecated-method/924`
+
 ### **Nommer ses commits?**
 
 - Commit often!
