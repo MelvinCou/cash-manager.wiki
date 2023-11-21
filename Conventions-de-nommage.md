@@ -1,7 +1,9 @@
 # Comment bien utiliser Git
 
 ### **Créer une branche ?**
+
   `<type>/<name>/<issue_ID>` \
+
 **Les types de branche :**
 
     - feature: Ajout d’une nouvelle fonctionnalité;
@@ -20,6 +22,22 @@
     - Le nom doit respecter la convention kebab-case (les mots doivent être en minuscule et liés par des tirets “-“);
 
 Le reste fait référence au **numéro du ticket** (issue)
+
+**Quelques exemples** \
+feature/add-users-controller
+ 
+hotfix/profile-page-error/621
+ 
+experiment/try-api-key
+ 
+chore/remove-deprecated-method/924
+feature/add-users-controller
+ 
+hotfix/profile-page-error/621
+ 
+experiment/try-api-key
+ 
+chore/remove-deprecated-method/924
 ### **Nommer ses commits?**
 
 - Commit often!
