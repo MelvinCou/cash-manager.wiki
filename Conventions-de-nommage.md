@@ -1,8 +1,8 @@
 # Comment bien utiliser Git
 
 ### **Créer une branche ?**
-  `<type>/<name>/<issue_ID>`\
-**Les types de branche :**\
+  `<type>/<name>/<issue_ID>`
+\**Les types de branche :**\
 
     - feature: Ajout d’une nouvelle fonctionnalité;
 
@@ -14,7 +14,7 @@
 
     - experiment: Expérimentation de fonctionnalités.
 
-**Le nom de la branche :**\
+**Le nom de la branche :** \
 Le nom de la branche décrit succinctement le but de celle-ci. Certaines règles doivent être respectées :\
 
     - Le nom doit faire moins de 50 caractères;
