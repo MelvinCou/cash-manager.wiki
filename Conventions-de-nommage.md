@@ -1,3 +1,6 @@
+Sources : 
+- https://www.codeheroes.fr/2020/06/29/git-comment-nommer-ses-branches-et-ses-commits/
+- https://grafikart.fr/tutoriels/nommage-commit-1009
 
 ## **Créer une branche ?**
 
@@ -64,7 +67,7 @@ Pas de "." à la fin de la description
 **Description** permet de détailler plus en profondeur les motivations derrière le changement.\
 Les règles sont les mêmes que pour la partie Sujet.
 
-  Exemple:
+  **Exemple** :
   ```sh
   git commit -m 'Infinite loop when pressing Alt-F4
 
@@ -73,32 +76,3 @@ Les règles sont les mêmes que pour la partie Sujet.
   
   Linked #101'
   ```
-
-### **How to submit a pull request?**
-
-- Format your code using Mix Format & Prettier
-
-- Make sure your code has a proper set of unit tests that all pass
-
-- Once validated, merge to PR to `main` and remove the source branch with `git branch -D <branch_name>`.
-
-### **How to update your feature branch?**
-
-Use the following commands to update your feature branch with the latest changes from `main`:
-```sh
-# When checked out on your feature branch
-git add .     # OPTIONAL: when you have uncommitted changes
-git stash     # OPTIONAL: when you have uncommitted changes
-git pull --rebase origin main
-# Fix conflicts if needed
-git stash pop # OPTIONAL: when you have uncommitted changes
-```
-
-Additionally, you can configure Git to always rebase by default when running `git pull`:
-```sh
-git config --global pull.rebase true
-```
-
----
-
-THANKS! 💚
