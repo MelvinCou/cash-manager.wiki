@@ -3,10 +3,15 @@
 ### **Créer une branche ?**
   `<type>/<name>/<issue_ID>`
 **Les types de branche :**
+
     - feature: Ajout d’une nouvelle fonctionnalité;
+
     - bugfix: Correction d’un bug;
+
     - hotfix: Correction d’un bug critique;
+
     - chore: Nettoyage du code;
+
     - experiment: Expérimentation de fonctionnalités.
 
 **Le nom de la branche :**
