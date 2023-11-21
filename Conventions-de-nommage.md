@@ -4,7 +4,7 @@ Sources :
 
 ## **Créer une branche ?**
 
-  `<type>/<name>/<issue_ID>` 
+  `<type>/<issue_ID>-<name>` 
 
 **Les types de branche :**
 
@@ -26,13 +26,14 @@ Sources :
 Le reste fait référence au **numéro du ticket** (issue)
 
 **Quelques exemples** \
-`feature/add-users-controller`
+
+`feature/27-add-users-controller`
  
-`hotfix/profile-page-error/621`
+`hotfix/621-profile-page-error/`
  
-`experiment/try-api-key`
+`experiment/63-try-api-key`
  
-`chore/remove-deprecated-method/924`
+`chore/924-remove-deprecated-method`
 
 ## **Nommer ses commits?**
 
