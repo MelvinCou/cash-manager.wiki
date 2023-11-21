@@ -2,7 +2,7 @@
 
 ### **Créer une branche ?**
   `<type>/<name>/<issue_ID>`
-\**Les types de branche :**\
+\ **Les types de branche :**
 
     - feature: Ajout d’une nouvelle fonctionnalité;
 
@@ -14,8 +14,7 @@
 
     - experiment: Expérimentation de fonctionnalités.
 
-**Le nom de la branche :** \
-Le nom de la branche décrit succinctement le but de celle-ci. Certaines règles doivent être respectées :\
+**Le nom de la branche** décrit succinctement le but de celle-ci. Certaines règles doivent être respectées :\
 
     - Le nom doit faire moins de 50 caractères;
     - Le nom doit respecter la convention kebab-case (les mots doivent être en minuscule et liés par des tirets “-“);
