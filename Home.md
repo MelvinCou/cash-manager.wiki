@@ -2,9 +2,11 @@ Technologies :
 
 Serveur bancaire :
 
-* Java
+* Java version 17
 * Spring
-  * Spring-security
+  * Spring Boot version 3.1.5
+  * Spring Data JPA
+  * Spring Security
 * Maven
 
 Terminal mobile :
