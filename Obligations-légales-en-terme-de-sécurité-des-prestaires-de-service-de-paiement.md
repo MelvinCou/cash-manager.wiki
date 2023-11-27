@@ -7,7 +7,7 @@ _Loi française (Banque de France) :_ https://www.banque-france.fr/system/files/
 # Gestion des risques
 Ces deux textes insistent particulièrement sur le maintien d'une documentation précise sur la gestion des risques, comportant ces 3 étapes : 
 > 1. Identification du risque : date, nom, description brève de ce risque, ses effets
-> 2. Évaluation du risque : donner sa probabilité (entre rare, courant, fréquent) et sa gravité (mineur, significatif, grave, catastrophique). On peut déjà déterminer s'il s'agit d'un risque acceptable, à réduire, ou inaceptable via le diagramme de Farmer :
+> 2. Évaluation du risque : donner sa probabilité (entre rare, courant, fréquent) et sa gravité (mineur, significatif, grave, catastrophique). On peut déjà déterminer s'il s'agit d'un risque acceptable, à réduire, ou innaceptable via le diagramme de Farmer :
 ![image](https://github.com/EpitechMscProPromo2025/T-DEV-700-NAN_2/assets/148697711/d244dba1-1fe6-4382-abab-057cd2dca964)
 
 > 3. Élaboration d'un plan d'atténuation voire suppression du risque : réflexion et création d'une solution permettant d'éliminer ce risque, ou de pouvoir le prévenir pour avoir une réponse rapide et adaptée s'il se produisait
