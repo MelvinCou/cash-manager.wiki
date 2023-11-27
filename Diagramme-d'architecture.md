@@ -5,4 +5,12 @@ Diagramme d'architecture du projet avec les conventions d'un diagramme de compos
 # Terminal
 
 C'est la partie représentant l'interface utilisateur du téléphone mobile.
-Elle comporte le choix des produits, avec possibilité de les ajouter dans un panier.
+
+Elle comporte le choix des produits, avec possibilité de les ajouter dans un panier et de valider ce panier pour procéder au paiement.
+Deux choix de paiements s'offrent à l'utilisateur : 
+- NFC (lecture de carte),
+- QR code (simulation de chèque).
+
+# Coordinator
+
+Cette partie sert de point d'entrée au terminal et permet de rediriger les points d'API a appeler pour communiquer avec la partie **server**
