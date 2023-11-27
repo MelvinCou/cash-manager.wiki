@@ -20,9 +20,11 @@ Cette partie sert de point d'entrée au terminal et permet de rediriger les poin
 ### Shop
 
 C'est la partie responsable de la gestion de la boutique. Elle assure la disponibilité des produits et la viabilité des commandes faîtes depuis le terminal.
+
 Trois modules la compose.
-**order** : Définit la commande passée et stocke l'état de la transaction bancaire.
-**cart** : Définit le panier lors de l'achat.
+
+**order** : Définit la commande passée et stocke l'état de la transaction bancaire.\
+**cart** : Définit le panier lors de l'achat.\
 **product** : Définit un produit en vente dans la boutique.
 
 ### Bank
