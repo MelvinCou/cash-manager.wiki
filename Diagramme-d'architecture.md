@@ -14,3 +14,17 @@ Deux choix de paiements s'offrent à l'utilisateur :
 # Coordinator
 
 Cette partie sert de point d'entrée au terminal et permet de rediriger les points d'API a appeler pour communiquer avec la partie **server**
+
+# Server
+
+### Shop
+
+C'est la partie responsable de la gestion de la boutique. Elle assure la disponibilité des produits et la viabilité des commandes faîtes depuis le terminal.
+Trois modules la compose.
+**order** : Définit la commande passée et stocke l'état de la transaction bancaire.
+**cart** : Définit le panier lors de l'achat.
+**product** : Définit un produit en vente dans la boutique.
+
+### Bank
+
+Cette partie sert de gestion des transactions bancaires. 
