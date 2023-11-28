@@ -1,15 +1,25 @@
 Diagramme d'architecture du projet avec les conventions d'un diagramme de composants.
 
-![architecture_diagram](https://github.com/MelvinCou/cash-manager/assets/78731713/48fb04d5-4cef-4401-9d50-4ed3c97a08e0)
+![architecture_diagram](https://github.com/MelvinCou/cash-manager/assets/78731713/67d77ade-f63d-41a3-8b1f-4efe8220bd59)
 
 # Terminal
 
 C'est la partie représentant l'interface utilisateur du téléphone mobile.
 
 Elle comporte le choix des produits, avec possibilité de les ajouter dans un panier et de valider ce panier pour procéder au paiement.
-Deux choix de paiements s'offrent à l'utilisateur : 
-- NFC (lecture de carte),
-- QR code (simulation de chèque).
+Trois module la compose.
+### authentication
+
+C'est le module responsable de l'authentification d'un utilisateur. 
+
+### product
+
+Ce module sert à la visualisation des produits à vendre par la boutique.
+Il se charge d'afficher la liste des produits et le panier lors d'un processus pré payement.
+
+### payment
+
+Module à la charge du paiement d'un panier, il sert à générer les QR codes, afficher un lecteur de carte et d'appeler l'API lors d'un processus de transaction bancaire.
 
 # Coordinator
 
@@ -29,4 +39,37 @@ Trois modules la compose.
 
 ### Bank
 
-Cette partie sert de gestion des transactions bancaires. 
+Cette partie simule une application bancaire. 
+Elle permet de gérer les comptes utilisateur et de vérifier la viabilité d'une transaction bancaire lors d'un achat.
+
+Quatre modules la compose.
+
+### transaction
+
+C'est un module central, il permet de gérer l'état d'une transaction et d'envoyer les informations nécessaires.
+il est décisionnaire lors d'un mouvement d'argent, il effectue les transactions d'argent entre les comptes.
+
+Il sert aussi de point de sortie de l'application pour prévenir un service extérieur du bon fonctionnement ou non de la transaction.
+**Fonctionnalités** :  
+- Créditer un compte,
+- Décréditer un compte,
+- Prévenir lors d'un mouvement.
+
+### account
+
+Ce module sert à gérer la partie compte des clients de la banque.
+Il définit le profil d'un client et gère les différents comptes qu'il peut avoir.
+
+**Fonctionnalités** : 
+- CRUD des comptes,
+- Vérifier la véracité d'un compte,
+- Bloquer un compte (si fraude).
+
+## log
+
+Ce module sert à la gestion des logs, il gère l'état des historiques de transactions et aide à la décision d'une action bancaire.
+
+**Fonctionnalités** : 
+- Créer des logs,
+- Comparer des logs.
+ 
