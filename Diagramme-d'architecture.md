@@ -27,7 +27,7 @@ Cette partie sert de point d'entrée au terminal et permet de rediriger les poin
 
 # Server
 
-### Shop
+## Shop
 
 C'est la partie responsable de la gestion de la boutique. Elle assure la disponibilité des produits et la viabilité des commandes faîtes depuis le terminal.
 
@@ -37,7 +37,7 @@ Trois modules la compose.
 **cart** : Définit le panier lors de l'achat.\
 **product** : Définit un produit en vente dans la boutique.
 
-### Bank
+## Bank
 
 Cette partie simule une application bancaire. 
 Elle permet de gérer les comptes utilisateur et de vérifier la viabilité d'une transaction bancaire lors d'un achat.
@@ -50,6 +50,7 @@ C'est un module central, il permet de gérer l'état d'une transaction et d'envo
 il est décisionnaire lors d'un mouvement d'argent, il effectue les transactions d'argent entre les comptes.
 
 Il sert aussi de point de sortie de l'application pour prévenir un service extérieur du bon fonctionnement ou non de la transaction.
+
 **Fonctionnalités** :  
 - Créditer un compte,
 - Décréditer un compte,
@@ -65,7 +66,7 @@ Il définit le profil d'un client et gère les différents comptes qu'il peut av
 - Vérifier la véracité d'un compte,
 - Bloquer un compte (si fraude).
 
-## log
+### log
 
 Ce module sert à la gestion des logs, il gère l'état des historiques de transactions et aide à la décision d'une action bancaire.
 
