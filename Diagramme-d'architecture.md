@@ -33,9 +33,17 @@ C'est la partie responsable de la gestion de la boutique. Elle assure la disponi
 
 Trois modules la compose.
 
-**order** : Définit la commande passée et stocke l'état de la transaction bancaire.\
-**cart** : Définit le panier lors de l'achat.\
-**product** : Définit un produit en vente dans la boutique.
+### order 
+
+Définit la commande passée et stocke l'état de la transaction bancaire.
+
+### cart 
+
+Définit le panier lors de l'achat.
+
+### product
+
+Définit un produit en vente dans la boutique.
 
 ## Bank
 
