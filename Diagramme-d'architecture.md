@@ -81,4 +81,11 @@ Ce module sert à la gestion des logs, il gère l'état des historiques de trans
 **Fonctionnalités** : 
 - Créer des logs,
 - Comparer des logs.
+
+### common
+Ce module permet de regrouper les parties communes de l'application, il peut-être appelé mais n'a pas de dépendances à d'autres modules en son sein.
+
+**Fonctionnalités** : 
+- Modèles communs,
+- Fonctions services globalisées.
  
