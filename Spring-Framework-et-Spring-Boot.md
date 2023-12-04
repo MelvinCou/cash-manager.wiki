@@ -51,7 +51,7 @@ Ces différents scripts seront stockés dans la table flyway_schema_migration, a
 
 Pour plus d'informations, aller voir la documentation officielle https://documentation.red-gate.com/flyway/quickstart-how-flyway-works
 
-##JPA Buddy
+## JPA Buddy
 Il s'agit d'un plugin de IntelliJ qui facilite la création des fichier de migration. Il peut prendre en compte les différentes entités créer dans l'application et génère le script SQL correspond. Prend en charge aussi les différentes relations.
 ![image](https://github.com/MelvinCou/cash-manager/assets/148697711/7678be1b-f71f-4544-97f9-48e35e0d876e)
 
