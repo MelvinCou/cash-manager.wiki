@@ -51,7 +51,10 @@ Cette partie simule une application bancaire.
 Elle permet de gérer les comptes utilisateur et de vérifier la viabilité d'une transaction bancaire lors d'un achat.
 
 Quatre modules la compose.
+
+
 Les noms des modules commencent par : com.cashmanager.
+
 Exemple : Pour le module account -> com.cashmanager.account
 
 ### transaction
