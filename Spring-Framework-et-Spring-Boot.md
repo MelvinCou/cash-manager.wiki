@@ -49,6 +49,8 @@ Exemple : V1__create_users.sql.
 
 Ces différents scripts seront stockés dans la table flyway_schema_migration, automatiquement créée lors du premier lancement de l'application.
 
+Pour plus d'informations, aller voir la documentation officielle https://documentation.red-gate.com/flyway/quickstart-how-flyway-works
+
 ##JPA Buddy
 Il s'agit d'un plugin de IntelliJ qui facilite la création des fichier de migration. Il peut prendre en compte les différentes entités créer dans l'application et génère le script SQL correspond. Prend en charge aussi les différentes relations.
 ![image](https://github.com/MelvinCou/cash-manager/assets/148697711/7678be1b-f71f-4544-97f9-48e35e0d876e)
@@ -64,3 +66,5 @@ Entrer le nom du fichier (voir ci-dessus pour convention de nommage), puis valid
 ![image](https://github.com/MelvinCou/cash-manager/assets/148697711/8a6d4d04-4213-4c7b-b495-85290cf75773)
 
 Votre nouveau fichier de migration est créé !
+
+Pour plus d'informations, aller voir la documentation officiel https://jpa-buddy.com/documentation/
