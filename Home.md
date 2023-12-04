@@ -4,7 +4,7 @@ Serveur bancaire :
 
 * Java version 17
 * Spring
-  * Spring Boot version 3.1.5
+  * Spring Boot version 3.2.0
   * Spring Data JPA
   * Spring Security
 * Maven
