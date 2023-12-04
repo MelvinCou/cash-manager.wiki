@@ -37,3 +37,23 @@ En ce qui concerne les dépendances (à sélectionner sur la droite), en voici q
 
 ## Quelques annotations utiles
 
+## Flyway Et JPA Buddy
+
+# Flyway
+Il s'agit d'une librairie compatible avec Spring permettant de gérer les fichiers de migrations.
+A l'initialisation du projet, un dossier ressources/db.migrations a été créé.
+Dans ce dossier, créer votre premier fichier de migration (script SQL) qui respecte ces conventions : 
+V(version)[numéro]__[action].sql
+Exemple : V1__create_users.sql.
+
+Ces différents scripts seront stockés dans la table flyway_schema_migration, automatiquement créée lors du premier lancement de l'application.
+
+#JPA Buddy
+Il s'agit d'un plugin de IntelliJ qui facilite la création des fichier de migration. Il peut prendre en compte les différentes entités créer dans l'application et génère le script SQL correspond. Prend en charge aussi les différentes relations.
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/7678be1b-f71f-4544-97f9-48e35e0d876e)
+
+Sélectionner Flyway Versionned Migration.
+
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/e519172c-b6c9-4544-9002-db9cc672524d)
+
+Rajouter votre DB connection si cela n'est pas rempli automatiquement, puis OK.
