@@ -36,7 +36,7 @@ En ce qui concerne les dépendances (à sélectionner sur la droite), en voici q
 
 
 ## Quelques annotations utiles
-
+A remplir au fur et à mesure
 
 # Flyway Et JPA Buddy
 
