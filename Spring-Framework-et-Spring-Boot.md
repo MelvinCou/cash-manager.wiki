@@ -57,3 +57,9 @@ Sélectionner Flyway Versionned Migration.
 ![image](https://github.com/MelvinCou/cash-manager/assets/148697711/e519172c-b6c9-4544-9002-db9cc672524d)
 
 Rajouter votre DB connection si cela n'est pas rempli automatiquement, puis OK.
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/6eb71cce-19c9-408e-a7b5-a53c4af47047)
+
+Entrer le nom du fichier (voir ci-dessus pour convention de nommage), puis valider.
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/8a6d4d04-4213-4c7b-b495-85290cf75773)
+
+Votre nouveau fichier de migration est créé !
