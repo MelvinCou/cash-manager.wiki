@@ -25,9 +25,20 @@ Module à la charge du paiement d'un panier, il sert à générer les QR codes, 
 
 Ce module contiendra plusieurs parties :
 - api_gateway : router de l'application, réorientant les différentes requêtes HTTP.
-- mediator : module qui va dispatcher les notifications entre les différents module bank et shop lors des étapes de commandes et de paiement.
+- mediator : module qui va dispatcher les notifications entre les différents module bank et shop lors des étapes de commandes et de paiement. Voici son diagramme de classe : 
+
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/3bf487f8-d19c-4470-bc5f-fb7e70131e92)
+
 
 Ce schéma illustre de manière dynamique les différentes étapes gérées par le mediator : 
+![image](https://github.com/MelvinCou/cash-manager/assets/148697711/8928b4d2-4c67-4224-addd-9a44b082d81d)
+
+Dans le scénario nominal : 
+* 1 et 2 : MediatorController notifie ShopController de la création d'une commande. Cette notification se fait via MediatorService, et transite grâce à ShopTransmitter.
+* 3 et 4 : ShopController renvoie une réponse, via ShopTransmitter, à MediatorController
+* 5 et 6 : MediatorController notifie BankController d'une nouvelle transaction. Bank gère la création de la transaction, la vérification des informations de paiement, la vérification de la solvabilité du compte, et le transfert de fond.
+* 7 et 8 : BankController revoie une réponse, via BankTransmitter, à MediatorController
+* 9, 10, 11, 12 : la mise à jour de la commande et de la transaction en base de données est faite.
 
 
 # Server
