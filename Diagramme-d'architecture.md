@@ -23,7 +23,12 @@ Module à la charge du paiement d'un panier, il sert à générer les QR codes, 
 
 # Coordinator
 
-Cette partie sert de point d'entrée au terminal et permet de rediriger les points d'API a appeler pour communiquer avec la partie **server**
+Ce module contiendra plusieurs parties :
+- api_gateway : router de l'application, réorientant les différentes requêtes HTTP.
+- mediator : module qui va dispatcher les notifications entre les différents module bank et shop lors des étapes de commandes et de paiement.
+
+Ce schéma illustre de manière dynamique les différentes étapes gérées par le mediator : 
+
 
 # Server
 
