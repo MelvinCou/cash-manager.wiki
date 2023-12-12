@@ -27,8 +27,9 @@ Ce module contiendra plusieurs parties :
 - api_gateway : router de l'application, réorientant les différentes requêtes HTTP.
 - mediator : module qui va dispatcher les notifications entre les différents module bank et shop lors des étapes de commandes et de paiement. Voici son diagramme de classe : 
 
-![image](https://github.com/MelvinCou/cash-manager/assets/148697711/3bf487f8-d19c-4470-bc5f-fb7e70131e92)
 
+
+![Diagramme de classe (partie Coordinator)](https://github.com/MelvinCou/cash-manager/assets/148697711/70448cb7-aeba-47a7-975f-4c56a7cc77e3)
 
 Ce schéma illustre de manière dynamique les différentes étapes gérées par le mediator : 
 ![image](https://github.com/MelvinCou/cash-manager/assets/148697711/8928b4d2-4c67-4224-addd-9a44b082d81d)
