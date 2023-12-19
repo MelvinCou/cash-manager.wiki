@@ -12,5 +12,4 @@
 - Une transaction est possible seulement pour un compte actif.
 - on utilise postgresql pour géré une grande quantité de données liée entre elles, l'utilisation de contrainte pour ganrantir l'intégrité et la facilité pour les membres du projet avec les bases des données relationnels.
 
-![drawSQL-cash-manager-export-2023-12-04](https://github.com/MelvinCou/cash-manager/assets/113338357/d057ecda-0cbe-4aeb-946e-8b2b53101776)
-
+![drawSQL-cash-manager-export-2023-12-19](https://github.com/MelvinCou/cash-manager/assets/113338357/7bd708c2-c877-41b0-8159-9f118400d78a)
