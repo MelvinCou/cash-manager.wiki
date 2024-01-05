@@ -1,6 +1,7 @@
 Diagramme d'architecture du projet avec les conventions d'un diagramme de composants.
 
-![architecture_diagram](https://github.com/MelvinCou/cash-manager/assets/78731713/67d77ade-f63d-41a3-8b1f-4efe8220bd59)
+![image](https://github.com/MelvinCou/cash-manager/assets/78731713/909bd2e6-4fbf-45d4-8b73-e3b78bbe12a2)
+
 
 # Terminal
 
