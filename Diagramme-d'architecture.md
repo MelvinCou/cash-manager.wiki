@@ -67,7 +67,7 @@ Définit un produit en vente dans la boutique.
 Cette partie simule une application bancaire. 
 Elle permet de gérer les comptes utilisateur et de vérifier la viabilité d'une transaction bancaire lors d'un achat.
 
-Quatre modules la compose.
+Trois modules la compose.
 
 
 Les noms des modules commencent par : com.cashmanager.
@@ -79,12 +79,13 @@ Exemple : Pour le module account -> com.cashmanager.account
 C'est un module central, il permet de gérer l'état d'une transaction et d'envoyer les informations nécessaires.
 il est décisionnaire lors d'un mouvement d'argent, il effectue les transactions d'argent entre les comptes.
 
-Il sert aussi de point de sortie de l'application pour prévenir un service extérieur du bon fonctionnement ou non de la transaction.
+Il sert aussi de point d'entré et de sortie de l'application pour prévenir un service extérieur du bon fonctionnement ou non de la transaction.
 
 **Fonctionnalités** :  
 - Créditer un compte,
 - Décréditer un compte,
-- Prévenir lors d'un mouvement.
+- Prévenir lors d'un mouvement,
+- Vérifier l'état global des transactions et créer des logs en lien avec elles.
 
 ### account
 
@@ -95,19 +96,18 @@ Il définit le profil d'un client et gère les différents comptes qu'il peut av
 - CRUD des comptes,
 - Vérifier la véracité d'un compte,
 - Bloquer un compte (si fraude).
+- Effectuer un transfert d'argent entre deux comptes.
 
-### log
+### database
 
-Ce module sert à la gestion des logs, il gère l'état des historiques de transactions et aide à la décision d'une action bancaire.
-
-**Fonctionnalités** : 
-- Créer des logs,
-- Comparer des logs.
-
-### common
-Ce module permet de regrouper les parties communes de l'application, il peut-être appelé mais n'a pas de dépendances à d'autres modules en son sein.
+Ce module est centré sur la base de donnée de module parent bank.
+Il contient les entités dont a besoin l'application pour fonctionner.
+Il a également un dossier pour les mappers, fonctionnalités permettant de transformer les entités en DTO et inversement.
+ 
+## common
+Ce module permet de regrouper les parties communes de l'application, il peut-être appelé mais n'a pas de dépendances à d'autres modules en son sein. Il se trouve à la même racine que le module bank.
 
 **Fonctionnalités** : 
 - Modèles communs,
+- Énumérations,
 - Fonctions services globalisées.
- 
